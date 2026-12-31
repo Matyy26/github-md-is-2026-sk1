@@ -7,7 +7,6 @@ string again = "y";
 
     Console.WriteLine("==== Blackjack ====");
 
-
     Random random = new Random();
     var firstCardNumber = random.Next(1, 11);
     var secondCardNumber = random.Next(1, 11);
@@ -51,7 +50,7 @@ string again = "y";
     }
     else{
 
-        if (dealerTotalCard < 17)
+        while (dealerTotalCard < 17)
         {
             Console.WriteLine($"Dealer má karty: {dealerFirstCard} a {dealerSecondCard}. Dealer si bere další kartu.");
             int dealerNextCard = random.Next(1, 11);
